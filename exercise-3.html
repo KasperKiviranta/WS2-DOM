@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 3 - Conditional Location</title>
+</head>
+<body>
+
+    <p>If you're using a Mozilla-based browser, you will be redirected.</p>
+
+    <script>
+        if (navigator.userAgent.includes("Mozilla")) {
+            location.href = "https://example.com/media";
+        }
+    </script>
+
+</body>
+</html>

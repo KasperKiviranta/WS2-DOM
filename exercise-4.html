@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 4 - Confirmation Dialog</title>
+</head>
+<body>
+
+    <button onclick="askStudent()">Click to Confirm</button>
+    <div id="result" style="margin-top:10px; font-weight:bold;"></div>
+
+    <script>
+        function askStudent() {
+            const isStudent = confirm("Are you a student?");
+            document.getElementById("result").innerHTML = "Your answer: " + isStudent;
+        }
+    </script>
+
+</body>
+</html>

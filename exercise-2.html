@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 2 - Repeating Text</title>
+</head>
+<body>
+
+    <div id="repeatingText"></div>
+
+    <script>
+        function repeatingText() {
+            const container = document.getElementById("repeatingText");
+            for (let i = 1; i <= 30; i++) {
+                container.innerHTML += "This is line " + i + "<br>";
+            }
+        }
+        repeatingText();
+    </script>
+
+</body>
+</html>
